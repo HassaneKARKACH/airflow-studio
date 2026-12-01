@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470" role="img" aria-labelledby="t">
+  <title id="t">Le socle : le dépôt décrit l'image et le déploiement, make up construit l'image custom et installe Airflow sur un cluster kind</title>
+  <defs>
+    <style>
+      text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #1f2328; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: 13px; }
+      .title { font-size: 15px; font-weight: 600; }
+      .head { font-weight: 600; }
+      .muted { fill: #57606a; font-size: 13px; }
+      .card { fill: #ffffff; stroke-width: 1.5; }
+      .pod { fill: #ffffff; stroke: #8c959f; }
+      .label { fill: #f6f8fa; stroke: #afb8c1; }
+      .flow { fill: none; stroke: #57606a; stroke-width: 1.5; }
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="978" height="468" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="490" y="31" text-anchor="middle" class="title">Poste : Ubuntu (WSL) + Docker Engine</text>
+
+  <!-- the repository -->
+  <rect x="35" y="55" width="250" height="390" rx="8" class="card" stroke="#8c959f"/>
+  <path d="M35,89 V63 a8,8 0 0 1 8,-8 H277 a8,8 0 0 1 8,8 V89 z" fill="#e7ebef" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="160" y="77" text-anchor="middle" class="head">Le dépôt</text>
+  <text x="55" y="114" class="muted">tout ce qui règle Airflow</text>
+  <rect x="55" y="131" width="210" height="30" rx="5" class="pod"/>
+  <text x="69" y="151" class="mono">image/Dockerfile</text>
+  <rect x="55" y="167" width="210" height="30" rx="5" class="pod"/>
+  <text x="69" y="187" class="mono">dags/</text>
+  <rect x="55" y="203" width="210" height="30" rx="5" class="pod"/>
+  <text x="69" y="223" class="mono">deploy/kind-config.yaml</text>
+  <rect x="55" y="239" width="210" height="30" rx="5" class="pod"/>
+  <text x="69" y="259" class="mono">deploy/values.yaml</text>
+  <rect x="55" y="275" width="210" height="30" rx="5" class="pod"/>
+  <text x="69" y="295" class="mono">deploy/theme.yaml</text>
+  <rect x="55" y="311" width="210" height="30" rx="5" class="pod"/>
+  <text x="69" y="331" class="mono">deploy/alerts.yaml</text>
+  <rect x="55" y="383" width="210" height="30" rx="15" class="label"/>
+  <text x="160" y="403" text-anchor="middle" class="mono head">make up</text>
+
+  <!-- the custom image -->
+  <rect x="330" y="55" width="250" height="150" rx="8" class="card" stroke="#d98a3d"/>
+  <path d="M330,89 V63 a8,8 0 0 1 8,-8 H572 a8,8 0 0 1 8,8 V89 z" fill="#fdebd3" stroke="#d98a3d" stroke-width="1.5"/>
+  <text x="455" y="77" text-anchor="middle" class="head">Image custom</text>
+  <rect x="350" y="131" width="210" height="30" rx="5" class="pod"/>
+  <text x="364" y="151" class="mono head">airflow-studio:3.4.0</text>
+  <text x="350" y="184" class="muted">construite sur apache/airflow:3.4.0</text>
+
+  <!-- the official chart -->
+  <rect x="330" y="240" width="250" height="118" rx="8" class="card" stroke="#4caf6d"/>
+  <path d="M330,274 V248 a8,8 0 0 1 8,-8 H572 a8,8 0 0 1 8,8 V274 z" fill="#dcf5e3" stroke="#4caf6d" stroke-width="1.5"/>
+  <text x="455" y="262" text-anchor="middle" class="head">Chart Helm officiel</text>
+  <rect x="350" y="290" width="210" height="30" rx="5" class="pod"/>
+  <text x="364" y="310" class="mono head">apache-airflow 1.22.0</text>
+  <text x="350" y="342" class="muted">LocalExecutor</text>
+
+  <!-- the kind cluster -->
+  <rect x="625" y="55" width="320" height="390" rx="8" class="card" stroke="#5b9bd5"/>
+  <path d="M625,89 V63 a8,8 0 0 1 8,-8 H937 a8,8 0 0 1 8,8 V89 z" fill="#dbeafe" stroke="#5b9bd5" stroke-width="1.5"/>
+  <text x="785" y="77" text-anchor="middle" class="head">Cluster kind</text>
+  <text x="645" y="114" class="mono head">airflow-studio-control-plane</text>
+  <rect x="645" y="125" width="280" height="26" rx="13" class="label"/>
+  <text x="659" y="143" class="mono">namespace airflow</text>
+  <rect x="645" y="167" width="280" height="30" rx="5" class="pod"/>
+  <text x="659" y="187" class="mono">pod : api-server</text>
+  <rect x="645" y="203" width="280" height="30" rx="5" class="pod"/>
+  <text x="659" y="223" class="mono">pod : scheduler</text>
+  <rect x="645" y="239" width="280" height="30" rx="5" class="pod"/>
+  <text x="659" y="259" class="mono">pod : dag-processor</text>
+  <rect x="645" y="275" width="280" height="30" rx="5" class="pod"/>
+  <text x="659" y="295" class="mono">pod : triggerer</text>
+  <rect x="645" y="311" width="280" height="30" rx="5" class="pod"/>
+  <text x="659" y="331" class="mono">pod : postgresql</text>
+  <rect x="645" y="347" width="280" height="30" rx="5" class="pod"/>
+  <text x="659" y="367" class="mono">pod : statsd</text>
+  <rect x="645" y="393" width="280" height="30" rx="15" class="label"/>
+  <text x="785" y="413" text-anchor="middle" class="mono head">UI : http://localhost:8080</text>
+
+  <!-- flows -->
+  <path class="flow" marker-end="url(#a)" d="M265,146 H330"/>
+  <text x="297" y="138" text-anchor="middle" class="muted">build</text>
+  <path class="flow" marker-end="url(#a)" d="M580,146 H625"/>
+  <text x="602" y="138" text-anchor="middle" class="muted">load</text>
+  <path class="flow" marker-end="url(#a)" d="M265,254 H297 V305 H330"/>
+  <path class="flow" marker-end="url(#a)" d="M580,305 H625"/>
+  <text x="602" y="297" text-anchor="middle" class="muted">install</text>
+</svg>

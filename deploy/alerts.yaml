@@ -1,0 +1,8 @@
+- message: "Bienvenue sur **airflow-studio**."
+  category: info
+- message: "Maintenance prévue demain à 10 h : l'instance sera coupée dix minutes."
+  category: warning
+- message: "La base de recette ne répond plus depuis ce matin."
+  category: error
+- message: "Habillage décrit dans la [doc d'Airflow](https://airflow.apache.org/docs/apache-airflow/stable/howto/customize-ui.html)."
+  category: info

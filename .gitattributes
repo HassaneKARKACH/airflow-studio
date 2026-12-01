@@ -1,0 +1,10 @@
+# Fins de ligne LF partout : le poste est Windows, les fichiers vont dans des conteneurs Linux.
+* text=auto eol=lf
+Dockerfile text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+
+# Binaires
+*.png binary

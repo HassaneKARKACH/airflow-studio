@@ -1,0 +1,50 @@
+apiServer:
+  env:
+    - name: AIRFLOW__API__INSTANCE_NAME
+      value: "airflow-studio"
+    - name: AIRFLOW__API__THEME
+      value: |
+        {
+          "tokens": {
+            "colors": {
+              "brand": {
+                "50": { "value": "oklch(0.98 0.009 258.8)" },
+                "100": { "value": "oklch(0.962 0.017 258.8)" },
+                "200": { "value": "oklch(0.923 0.035 258.8)" },
+                "300": { "value": "oklch(0.865 0.062 258.8)" },
+                "400": { "value": "oklch(0.689 0.158 258.8)" },
+                "500": { "value": "oklch(0.61 0.14 258.8)" },
+                "600": { "value": "oklch(0.53 0.121 258.8)" },
+                "700": { "value": "oklch(0.399 0.092 258.8)" },
+                "800": { "value": "oklch(0.324 0.074 258.8)" },
+                "900": { "value": "oklch(0.259 0.059 258.8)" },
+                "950": { "value": "oklch(0.179 0.041 258.8)" }
+              },
+              "gray": {
+                "50": { "value": "oklch(0.94 0.032 232)" },
+                "100": { "value": "oklch(0.915 0.038 232)" },
+                "200": { "value": "oklch(0.88 0.005 264)" },
+                "300": { "value": "oklch(0.78 0.008 264)" },
+                "400": { "value": "oklch(0.714 0.025 264.4)" },
+                "500": { "value": "oklch(0.52 0.015 264)" },
+                "600": { "value": "oklch(0.42 0.015 264)" },
+                "700": { "value": "oklch(0.34 0.012 264)" },
+                "800": { "value": "oklch(0.305 0.036 263)" },
+                "900": { "value": "oklch(0.25 0.038 262)" },
+                "950": { "value": "oklch(0.205 0.038 262)" }
+              },
+              "black": { "value": "oklch(0.155 0.04 262)" },
+              "white": { "value": "oklch(0.955 0.028 232)" }
+            }
+          },
+          "globalCss": {
+            ":root": {
+              "--chakra-fonts-body": "'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace !important",
+              "--chakra-fonts-heading": "'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace !important"
+            },
+            "body::before": { "content": "''", "position": "fixed", "top": "0", "left": "0", "right": "0", "height": "2px", "zIndex": "9999", "pointerEvents": "none", "background": "oklch(0.689 0.158 258.8)" },
+            "img[src*='/static/hk-']": { "width": "44px !important", "height": "44px !important", "maxWidth": "none !important" }
+          },
+          "icon": "/static/hk-light.svg",
+          "icon_dark_mode": "/static/hk-dark.svg"
+        }
