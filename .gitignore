@@ -1,0 +1,18 @@
+# Kubeconfig local du cluster kind : il porte les certificats du cluster
+/.kube/
+
+# Documents et outillage locaux, non publiés
+/.claude/
+/adr/
+/project/
+/PROJET.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Éditeurs et OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,26 @@
+airflowVersion: "3.4.0"
+
+executor: "LocalExecutor"
+
+images:
+  airflow:
+    repository: airflow-studio
+    tag: "3.4.0"
+    pullPolicy: Never
+
+# Public demo keys: without them, the chart draws new ones at each upgrade.
+apiSecretKey: 2136d2ec10dd9f3971c437eb4a43e7ef76071dc47dc8232c87c5890794207d01
+jwtSecret: d9a247c89fbf5615563c387b571261ec161dcf5c11526cd659cfa70db1b77522
+
+apiServer:
+  # deploy/alerts.yaml, read by the Alerts class of the image.
+  extraVolumes:
+    - name: alerts
+      configMap:
+        name: alerts
+  extraVolumeMounts:
+    - name: alerts
+      mountPath: /opt/airflow/alerts
+
+# The image carries its own airflow_local_settings.py: the chart must not mount one over it.
+airflowLocalSettings: ~

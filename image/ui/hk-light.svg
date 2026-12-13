@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .cycle{transform-box:view-box;transform-origin:50% 50%;animation:spin .8s ease-in-out 1 both}
+    @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.cycle{animation:none}}
+  </style>
+  <g class="cycle" fill="none" stroke="#274778" stroke-width="2.2" stroke-linecap="round">
+    <path d="M21.13 3.3A13.7 13.7 0 0 1 29.57 17.91"/>
+    <path d="M24.43 26.8A13.7 13.7 0 0 1 7.57 26.8"/>
+    <path d="M2.43 17.91A13.7 13.7 0 0 1 10.87 3.3"/>
+    <g fill="#4374be" stroke="none">
+      <circle cx="16" cy="2.3" r="1.9"/>
+      <circle cx="27.86" cy="22.85" r="1.9"/>
+      <circle cx="4.14" cy="22.85" r="1.9"/>
+    </g>
+  </g>
+  <path fill="#4374be" d="M7.6 10H10.3V14.7H13.3V10H16V22H13.3V17.2H10.3V22H7.6Z"/>
+  <path d="M19 10.6V21.4M24.2 10.6L19.3 16.2L24.4 21.4" fill="none" stroke="#274778" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
